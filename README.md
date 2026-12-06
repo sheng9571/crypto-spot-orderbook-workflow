@@ -5,40 +5,40 @@
 | Metric | Value |
 |--------|-------|
 | First date | 2026-07-10 |
-| Last date | 2026-12-03 |
-| Total days | 136 |
-| Total files | 11,883 |
-| Total size | 24.73 GB |
-| Size (7-day) | 1.53 GB |
-| Size (30-day) | 5.25 GB |
+| Last date | 2026-12-05 |
+| Total days | 149 |
+| Total files | 13,140 |
+| Total size | 28.55 GB |
+| Size (7-day) | 2.35 GB |
+| Size (30-day) | 6.66 GB |
 
 ## By Exchange
 
 | Exchange | Total Files | Total Size |
 |----------|-------------|------------|
-| binance | 3,219 | 13.13 GB |
-| bitstamp | 2,909 | 3.62 GB |
-| htx | 2,821 | 3.71 GB |
-| poloniex | 2,934 | 4.27 GB |
+| binance | 3,531 | 15.51 GB |
+| bitstamp | 3,221 | 4.02 GB |
+| htx | 3,133 | 4.28 GB |
+| poloniex | 3,255 | 4.74 GB |
 
 ## By Level
 
 | Level | Total Files | Total Size |
 |-------|-------------|------------|
-| l1 | 11,734 | 24.35 GB |
+| l1 | 12,991 | 28.17 GB |
 | l2 | 149 | 381.3 MB |
 
 ## Recent Days
 
 | Date | Files | Size | Gaps |
 |------|-------|------|------|
-| [2026-12-03](reports/daily/2026-12-03.md) | 40 | 89.5 MB | ⚠️ 56 |
-| [2026-12-01](reports/daily/2026-12-01.md) | 44 | 214.0 MB | ⚠️ 52 |
-| [2026-11-28](reports/daily/2026-11-28.md) | 96 | 190.1 MB | ✅ 0 |
-| [2026-11-25](reports/daily/2026-11-25.md) | 96 | 350.1 MB | ✅ 0 |
-| [2026-11-24](reports/daily/2026-11-24.md) | 88 | 251.9 MB | ⚠️ 8 |
-| [2026-11-23](reports/daily/2026-11-23.md) | 32 | 212.6 MB | ⚠️ 64 |
-| [2026-11-19](reports/daily/2026-11-19.md) | 96 | 263.1 MB | ✅ 0 |
+| [2026-12-05](reports/daily/2026-12-05.md) | 105 | 528.4 MB | ✅ 0 |
+| [2026-12-04](reports/daily/2026-12-04.md) | 96 | 557.5 MB | ✅ 0 |
+| [2026-12-02](reports/daily/2026-12-02.md) | 96 | 270.0 MB | ✅ 0 |
+| [2026-11-30](reports/daily/2026-11-30.md) | 96 | 292.1 MB | ✅ 0 |
+| [2026-11-29](reports/daily/2026-11-29.md) | 96 | 236.6 MB | ✅ 0 |
+| [2026-11-27](reports/daily/2026-11-27.md) | 96 | 278.8 MB | ✅ 0 |
+| [2026-11-26](reports/daily/2026-11-26.md) | 96 | 244.5 MB | ✅ 0 |
 
 ---
-*Last updated: 2026-12-05 22:49 UTC*
+*Last updated: 2026-12-06 23:10 UTC*

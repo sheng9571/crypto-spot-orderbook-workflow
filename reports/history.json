@@ -17180,12 +17180,157 @@
           }
         }
       }
+    },
+    {
+      "date": "2026-12-27",
+      "total_files": 94,
+      "total_bytes": 209475288,
+      "gaps": [
+        {
+          "exchange": "htx",
+          "symbol": "btcusdt",
+          "level": "l1",
+          "hour": 23
+        },
+        {
+          "exchange": "bitstamp",
+          "symbol": "btcusdt",
+          "level": "l1",
+          "hour": 23
+        }
+      ],
+      "by_exchange": {
+        "binance": {
+          "files": 24,
+          "bytes": 104743864,
+          "has_gaps": false
+        },
+        "bitstamp": {
+          "files": 23,
+          "bytes": 29561505,
+          "has_gaps": true
+        },
+        "htx": {
+          "files": 23,
+          "bytes": 36620803,
+          "has_gaps": true
+        },
+        "poloniex": {
+          "files": 24,
+          "bytes": 38549116,
+          "has_gaps": false
+        }
+      },
+      "by_symbol": {
+        "btcusdt": {
+          "files": 94,
+          "bytes": 209475288
+        }
+      },
+      "by_level": {
+        "l1": {
+          "files": 94,
+          "bytes": 209475288
+        }
+      },
+      "by_exchange_symbol": {
+        "binance": {
+          "btcusdt": {
+            "files": 24,
+            "bytes": 104743864
+          }
+        },
+        "bitstamp": {
+          "btcusdt": {
+            "files": 23,
+            "bytes": 29561505
+          }
+        },
+        "htx": {
+          "btcusdt": {
+            "files": 23,
+            "bytes": 36620803
+          }
+        },
+        "poloniex": {
+          "btcusdt": {
+            "files": 24,
+            "bytes": 38549116
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "total_files": 96,
+      "total_bytes": 245981693,
+      "gaps": [],
+      "by_exchange": {
+        "binance": {
+          "files": 24,
+          "bytes": 129798438,
+          "has_gaps": false
+        },
+        "bitstamp": {
+          "files": 24,
+          "bytes": 32164829,
+          "has_gaps": false
+        },
+        "htx": {
+          "files": 24,
+          "bytes": 45841863,
+          "has_gaps": false
+        },
+        "poloniex": {
+          "files": 24,
+          "bytes": 38176563,
+          "has_gaps": false
+        }
+      },
+      "by_symbol": {
+        "btcusdt": {
+          "files": 96,
+          "bytes": 245981693
+        }
+      },
+      "by_level": {
+        "l1": {
+          "files": 96,
+          "bytes": 245981693
+        }
+      },
+      "by_exchange_symbol": {
+        "binance": {
+          "btcusdt": {
+            "files": 24,
+            "bytes": 129798438
+          }
+        },
+        "bitstamp": {
+          "btcusdt": {
+            "files": 24,
+            "bytes": 32164829
+          }
+        },
+        "htx": {
+          "btcusdt": {
+            "files": 24,
+            "bytes": 45841863
+          }
+        },
+        "poloniex": {
+          "btcusdt": {
+            "files": 24,
+            "bytes": 38176563
+          }
+        }
+      }
     }
   ],
   "totals": {
-    "all_time_bytes": 36789772935,
-    "all_time_files": 15162,
+    "all_time_bytes": 37245229916,
+    "all_time_files": 15352,
     "first_date": "2026-07-10",
-    "last_date": "2026-12-26"
+    "last_date": "2026-12-28"
   }
 }
